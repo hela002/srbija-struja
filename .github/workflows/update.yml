@@ -1,0 +1,84 @@
+name: Update outages
+
+on:
+  schedule:
+    - cron: "0 */2 * * *" # every 2 hours (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [index.html, scraper.py, .github/workflows/update.yml]
+
+permissions:
+  contents: write # commit data/outages.json
+  pages: write # publish the website
+  id-token: write # required by deploy-pages
+
+concurrency:
+  group: update-outages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scrape and notify
+        id: scrape
+        continue-on-error: true # still save and publish; fail at the end
+        run: python scraper.py
+        env:
+          NTFY_TOPIC: ${{ vars.NTFY_TOPIC || secrets.NTFY_TOPIC }}
+          PUBLIC_NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
+          WATCH_MUNICIPALITIES: ${{ vars.WATCH_MUNICIPALITIES || secrets.WATCH_MUNICIPALITIES }}
+          WATCH_STREETS: ${{ secrets.WATCH_STREETS || vars.WATCH_STREETS }}
+          REGIONS: ${{ vars.REGIONS }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+      - name: Commit data if changed
+        run: |
+          git add data/outages.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: update outages"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      # A push made with GITHUB_TOKEN does not rebuild Pages, so deploy here.
+      - name: Collect site files
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp data/outages.json _site/data/
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Report scraper failure
+        if: steps.scrape.outcome == 'failure'
+        run: |
+          echo "::error::scraper.py failed, see the 'Scrape and notify' step"
+          exit 1
