@@ -1,6 +1,6 @@
 {
- "last_updated": "2026-12-23T14:22:07+01:00",
- "last_success": "2026-12-23T14:22:07+01:00",
+ "last_updated": "2026-12-23T16:26:25+01:00",
+ "last_success": "2026-12-23T16:26:25+01:00",
  "failed_pages": 0,
  "repository": "hela002/srbija-struja",
  "ntfy_topic": "",
@@ -121,7 +121,7 @@
    ],
    "streets_latin": "Naselje Stara Očaga-prema benzinskoj pumpi.",
    "streets_cyrillic": "Насеље Стара Очага-према бензинској пумпи.",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
    "id": "36ce8cb64f575dc1e916e15c1403730f5be3de1553dde1cfc06d7c1df1bdd750",
@@ -136,7 +136,7 @@
    ],
    "streets_latin": "Naselje Baroševac zaseok Strana.",
    "streets_cyrillic": "Насеље Барошевац засеок Страна.",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
    "id": "05c9d4dc6e8544842063c5cdd275970bb2c21f3d9d42cff86b6b046f3b197598",
@@ -152,7 +152,7 @@
    ],
    "streets_latin": "Naselje ŠEPŠIN: MLINSKA: 22, ŠEPŠIN: 9,109,115,",
    "streets_cyrillic": "Насеље ШЕПШИН: МЛИНСКА: 22, ШЕПШИН: 9,109,115,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
    "id": "abb0883f1295a5ca21f1202a082610ae96ef6b4d21473ca548f52dff2d00023d",
@@ -167,7 +167,7 @@
    ],
    "streets_latin": "Naselje BG-KRNJAČA: PARTIZANSKI BLOK ULICA 1: 8B,",
    "streets_cyrillic": "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
    "id": "91f32ff65f57e827e1d0c3803a5d104fd65f1149a80fc9b4836ba7eabe8497a5",
@@ -182,7 +182,7 @@
    ],
    "streets_latin": "Naselje BG-KRNJAČA: PANČEVAČKI PUT: 148A-150,121-127A,131-137,",
    "streets_cyrillic": "Насеље БГ-КРЊАЧА: ПАНЧЕВАЧКИ ПУТ: 148А-150,121-127А,131-137,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
    "id": "2d5d14d558bb007b06a03026979aa20a182e94e214a564462de930fd2d3b83c0",
@@ -202,7 +202,7 @@
    ],
    "streets_latin": "BUL KRALj.ALEKSANDRA: 92,98-122, GOLSVORDIJEVA: 29,33-33,37, HADŽI-ĐERINA: 10-14,22-22,11-21,29-33, MLATIŠUMINA: 6A, MOLEROVA: 86-88, TRNSKA: 32,21,",
    "streets_cyrillic": "БУЛ КРАЉ.АЛЕКСАНДРА: 92,98-122, ГОЛСВОРДИЈЕВА: 29,33-33,37, ХАЏИ-ЂЕРИНА: 10-14,22-22,11-21,29-33, МЛАТИШУМИНА: 6А, МОЛЕРОВА: 86-88, ТРНСКА: 32,21,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
    "id": "b1dbbeaaa002e98e4f468b16d3874f073c2cc98d95219b1fcf7d347d0a1f5555",
@@ -217,6 +217,143 @@
    ],
    "streets_latin": "KRUNSKA: 61-63F/8,",
    "streets_cyrillic": "КРУНСКА: 61-63Ф/8,",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+  },
+  {
+   "id": "ad635ba9d93abe6f35ff4a0f2bad9141fff4416e3a4c53d7bf706008703a43e6",
+   "date": "2026-12-25",
+   "day_label": "Prekosutra",
+   "region": "Beograd",
+   "municipality": "Lazarevac",
+   "time_window": "08:00 - 10:00",
+   "streets_raw": "Лајковац: насеље Радљево,Стубленица,Шарбане,Лисо поље,Бргуле.",
+   "streets": [
+    "Лајковац: насеље Радљево",
+    "Стубленица",
+    "Шарбане",
+    "Лисо поље",
+    "Бргуле."
+   ],
+   "streets_latin": "Lajkovac: naselje Radljevo,Stublenica,Šarbane,Liso polje,Brgule.",
+   "streets_cyrillic": "Лајковац: насеље Радљево,Стубленица,Шарбане,Лисо поље,Бргуле.",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+  },
+  {
+   "id": "af02139fbbb90e23636ea4d9e7107ee097d1613044733da789f61bf0c4841d3e",
+   "date": "2026-12-25",
+   "day_label": "Prekosutra",
+   "region": "Beograd",
+   "municipality": "Lazarevac",
+   "time_window": "09:00 - 11:00",
+   "streets_raw": "Насеље Велики Црљени засеок Луг.",
+   "streets": [
+    "Насеље Велики Црљени засеок Луг."
+   ],
+   "streets_latin": "Naselje Veliki Crljeni zaseok Lug.",
+   "streets_cyrillic": "Насеље Велики Црљени засеок Луг.",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+  },
+  {
+   "id": "40d890f1eb865c461a8ed00dade6dd16b83e56387ffed38afa326f94472b221b",
+   "date": "2026-12-25",
+   "day_label": "Prekosutra",
+   "region": "Beograd",
+   "municipality": "Lazarevac",
+   "time_window": "09:00 - 14:00",
+   "streets_raw": "Бранка Радичевића 38а-76,33-87б, Божидара Тодоровића,Војводе Путника 1-14,Олге Јеврић,Мије Алексића,Вука Караџића 2-16 (насеље Шушњарски пут).",
+   "streets": [
+    "Бранка Радичевића 38а-76, 33-87б",
+    "Божидара Тодоровића",
+    "Војводе Путника 1-14",
+    "Олге Јеврић",
+    "Мије Алексића",
+    "Вука Караџића 2-16 (насеље Шушњарски пут)."
+   ],
+   "streets_latin": "Branka Radičevića 38a-76,33-87b, Božidara Todorovića,Vojvode Putnika 1-14,Olge Jevrić,Mije Aleksića,Vuka Karadžića 2-16 (naselje Šušnjarski put).",
+   "streets_cyrillic": "Бранка Радичевића 38а-76,33-87б, Божидара Тодоровића,Војводе Путника 1-14,Олге Јеврић,Мије Алексића,Вука Караџића 2-16 (насеље Шушњарски пут).",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+  },
+  {
+   "id": "a7c3cf344fbd10c65d1509ecef86d2405779cf2cc9d039934971e7f7077b9c60",
+   "date": "2026-12-25",
+   "day_label": "Prekosutra",
+   "region": "Beograd",
+   "municipality": "Lazarevac",
+   "time_window": "09:00 - 15:00",
+   "streets_raw": "Љиг: насеље Кадина Лука засеок према Мишковића брду.",
+   "streets": [
+    "Љиг: насеље Кадина Лука засеок према Мишковића брду."
+   ],
+   "streets_latin": "Ljig: naselje Kadina Luka zaseok prema Miškovića brdu.",
+   "streets_cyrillic": "Љиг: насеље Кадина Лука засеок према Мишковића брду.",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+  },
+  {
+   "id": "2a8d5f890370dc653ef194189a8c4f32e3c0b0231e3f5aff2bbdc303298a7bea",
+   "date": "2026-12-25",
+   "day_label": "Prekosutra",
+   "region": "Beograd",
+   "municipality": "Lazarevac",
+   "time_window": "10:00 - 15:00",
+   "streets_raw": "Лајковац: насеље Лисо поље,Бргуле,Радљево засеоци (Економија и Шимнатице).",
+   "streets": [
+    "Лајковац: насеље Лисо поље",
+    "Бргуле",
+    "Радљево засеоци (Економија и Шимнатице)."
+   ],
+   "streets_latin": "Lajkovac: naselje Liso polje,Brgule,Radljevo zaseoci (Ekonomija i Šimnatice).",
+   "streets_cyrillic": "Лајковац: насеље Лисо поље,Бргуле,Радљево засеоци (Економија и Шимнатице).",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+  },
+  {
+   "id": "540b8459a55618e9023e10b8690f9cfb7d2662bcf0f859a7a5e9c998e03ce596",
+   "date": "2026-12-25",
+   "day_label": "Prekosutra",
+   "region": "Beograd",
+   "municipality": "Lazarevac",
+   "time_window": "12:00 - 13:00",
+   "streets_raw": "Насеље Зеоке засеок Страна.",
+   "streets": [
+    "Насеље Зеоке засеок Страна."
+   ],
+   "streets_latin": "Naselje Zeoke zaseok Strana.",
+   "streets_cyrillic": "Насеље Зеоке засеок Страна.",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+  },
+  {
+   "id": "58581a6dbc585bcecb5ef0eaa8b3b8a1697f0ecde6ffd0417b5fb015e7292d5e",
+   "date": "2026-12-25",
+   "day_label": "Prekosutra",
+   "region": "Beograd",
+   "municipality": "Mladenovac",
+   "time_window": "09:00 - 16:00",
+   "streets_raw": "Насеље МЛАДЕНОВАЦ (СЕЛО): ЈЕЛИЦЕ ОБРАДОВИЋ: 2-10,1, ПРОЛЕТЕРСКИХ БРИГАДА: 74-76,80-82,86,90-92,96-100,126-128А,134,138,142-150А,154-160,168-172,730,55-59,67-71,85-85,89-99,113,121А,127-129,137,169, СЕЛО МЛАДЕНОВАЦ: 3296,3, СЛАВКА МАНОЈЛОВИЋА: 84-94,98-100,104-106, СТРАХИЊЕ НОВАКОВИЋА-БАНА: 7, ВАРОВНИЧКА: 2,",
+   "streets": [
+    "Насеље МЛАДЕНОВАЦ (СЕЛО): ЈЕЛИЦЕ ОБРАДОВИЋ: 2-10, 1",
+    "ПРОЛЕТЕРСКИХ БРИГАДА: 74-76, 80-82, 86, 90-92, 96-100, 126-128А, 134, 138, 142-150А, 154-160, 168-172, 730, 55-59, 67-71, 85-85, 89-99, 113, 121А, 127-129, 137, 169",
+    "СЕЛО МЛАДЕНОВАЦ: 3296, 3",
+    "СЛАВКА МАНОЈЛОВИЋА: 84-94, 98-100, 104-106",
+    "СТРАХИЊЕ НОВАКОВИЋА-БАНА: 7",
+    "ВАРОВНИЧКА: 2"
+   ],
+   "streets_latin": "Naselje MLADENOVAC (SELO): JELICE OBRADOVIĆ: 2-10,1, PROLETERSKIH BRIGADA: 74-76,80-82,86,90-92,96-100,126-128A,134,138,142-150A,154-160,168-172,730,55-59,67-71,85-85,89-99,113,121A,127-129,137,169, SELO MLADENOVAC: 3296,3, SLAVKA MANOJLOVIĆA: 84-94,98-100,104-106, STRAHINJE NOVAKOVIĆA-BANA: 7, VAROVNIČKA: 2,",
+   "streets_cyrillic": "Насеље МЛАДЕНОВАЦ (СЕЛО): ЈЕЛИЦЕ ОБРАДОВИЋ: 2-10,1, ПРОЛЕТЕРСКИХ БРИГАДА: 74-76,80-82,86,90-92,96-100,126-128А,134,138,142-150А,154-160,168-172,730,55-59,67-71,85-85,89-99,113,121А,127-129,137,169, СЕЛО МЛАДЕНОВАЦ: 3296,3, СЛАВКА МАНОЈЛОВИЋА: 84-94,98-100,104-106, СТРАХИЊЕ НОВАКОВИЋА-БАНА: 7, ВАРОВНИЧКА: 2,",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+  },
+  {
+   "id": "f84f6eb7eaa7760e9739ced3aed6e905fb126db65137625ca04ea1015f3c69fb",
+   "date": "2026-12-25",
+   "day_label": "Prekosutra",
+   "region": "Beograd",
+   "municipality": "Vračar",
+   "time_window": "09:00 - 11:00",
+   "streets_raw": "МИЛЕШЕВСКА: ББ, ТОМАША ЈЕЖА: 2-6,14,",
+   "streets": [
+    "МИЛЕШЕВСКА: ББ",
+    "ТОМАША ЈЕЖА: 2-6, 14"
+   ],
+   "streets_latin": "MILEŠEVSKA: BB, TOMAŠA JEŽA: 2-6,14,",
+   "streets_cyrillic": "МИЛЕШЕВСКА: ББ, ТОМАША ЈЕЖА: 2-6,14,",
    "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
   },
   {
