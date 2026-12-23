@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Struja Srbija – planirana isključenja</title>
+<meta name="description" content="Planirana isključenja struje u Srbiji sa besplatnim obaveštenjima.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { darkMode: "class" };
+  try {
+    const saved = localStorage.getItem("theme");
+    if (saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches)
+      document.documentElement.classList.add("dark");
+  } catch (e) {}
+</script>
+<style type="text/tailwindcss">
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 dark:border-slate-700 px-3 py-2 text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800; }
+  .field { @apply w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2; }
+  .card { @apply rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4; }
+</style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+<div class="mx-auto max-w-3xl px-4 py-4 space-y-4">
+
+  <header class="flex flex-wrap items-center justify-between gap-2">
+    <h1 class="text-2xl font-bold">⚡ Struja Srbija</h1>
+    <div class="flex gap-2">
+      <button id="notifyBtn" class="btn">🔔 <span data-i18n="notify"></span></button>
+      <button id="langBtn" class="btn" aria-label="Language">EN</button>
+      <button id="themeBtn" class="btn" aria-label="Theme">◐</button>
+    </div>
+  </header>
+
+  <section class="rounded-xl border-2 border-amber-400 bg-amber-50 dark:bg-amber-950/40 p-4">
+    <h2 class="font-bold text-lg" data-i18n="suddenTitle"></h2>
+    <p class="text-sm mt-1" data-i18n="suddenText"></p>
+    <div class="grid sm:grid-cols-3 gap-2 mt-3">
+      <a class="btn !border-amber-500" href="tel:0800360300">📞 <span>0800 360 300<small class="block" data-i18n="allSerbia"></small></span></a>
+      <a class="btn !border-amber-500" href="tel:+381113957777">📞 <span>011 395 7777<small class="block">Beograd</small></span></a>
+      <a class="btn !border-amber-500" href="tel:+381118721007">📞 <span>011 8721 007<small class="block">Obrenovac</small></span></a>
+    </div>
+    <div class="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-sm underline">
+      <a href="https://www.beograd.rs/cir/tag2710/iskljucenja-na-elektricnoj-mrezi/1" target="_blank" rel="noopener" data-i18n="cityNotices"></a>
+      <a href="https://elektrodistribucija.rs/Prijava_kvarova_na_mrezi/" target="_blank" rel="noopener" data-i18n="edsReport"></a>
+    </div>
+    <button id="reportBtn" class="btn mt-3 w-full sm:w-auto !border-amber-500">📝 <span data-i18n="reportBtn"></span></button>
+  </section>
+
+  <section class="card">
+    <h2 class="font-bold" data-i18n="myStreets"></h2>
+    <p class="text-sm text-slate-500 dark:text-slate-400" data-i18n="myStreetsHint"></p>
+    <form id="streetForm" class="flex gap-2 mt-2">
+      <input id="streetInput" class="field" maxlength="80" autocomplete="off">
+      <button class="btn" data-i18n="add"></button>
+    </form>
+    <ul id="streetList" class="flex flex-wrap gap-2 mt-2"></ul>
+  </section>
+
+  <div class="grid sm:grid-cols-3 gap-2">
+    <input id="search" type="search" class="field sm:col-span-2" autocomplete="off">
+    <select id="muni" class="field"></select>
+  </div>
+
+  <p id="status" class="text-sm text-slate-500 dark:text-slate-400" role="status"></p>
+  <main id="results" class="space-y-3"></main>
+
+  <footer class="text-xs text-slate-500 dark:text-slate-400 py-6" data-i18n="disclaimer"></footer>
+</div>
+
+<dialog id="notifyDialog" class="w-[min(32rem,92vw)] rounded-xl p-5 bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100 backdrop:bg-black/60">
+  <h2 class="font-bold text-lg" data-i18n="howTitle"></h2>
+  <ol class="list-decimal pl-5 mt-3 space-y-2 text-sm">
+    <li><span data-i18n="step1"></span>
+      <a class="underline" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=io.heckel.ntfy">Android</a> ·
+      <a class="underline" target="_blank" rel="noopener" href="https://apps.apple.com/app/ntfy/id1625396347">iPhone</a></li>
+    <li data-i18n="step2"></li>
+    <li><span data-i18n="step3"></span>
+      <div id="topicBox" class="flex flex-wrap items-center gap-2 mt-1">
+        <code id="topic" class="rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 break-all"></code>
+        <button id="copyBtn" class="btn" data-i18n="copy"></button>
+        <a id="topicLink" class="underline" target="_blank" rel="noopener" data-i18n="openWeb"></a>
+      </div>
+      <p id="noTopic" class="mt-1 text-amber-600" data-i18n="noTopic"></p></li>
+    <li data-i18n="step4"></li>
+  </ol>
+  <form method="dialog" class="text-right mt-4"><button class="btn" data-i18n="close"></button></form>
+</dialog>
+
+<script>
+"use strict";
+
+const I18N = {
+  sr: {
+    notify: "Obaveštenja", suddenTitle: "Iznenadni nestanak struje?",
+    suddenText: "Elektrodistribucija ne objavljuje uživo spisak iznenadnih kvarova. Ovaj sajt prikazuje samo planirane radove. Ako je struja nestala, pozovite dežurnu službu.",
+    allSerbia: "Cela Srbija (besplatno)", cityNotices: "beograd.rs – servisne informacije",
+    edsReport: "EDS – prijava kvarova", reportBtn: "Prijavi nestanak u mojoj ulici",
+    myStreets: "Moje ulice", myStreetsHint: "Čuva se samo u ovom pregledaču. Ne menja push obaveštenja.",
+    add: "Dodaj", remove: "Ukloni", streetPh: "npr. Miloša Obrenovića", search: "Pretraga ulice, naselja, opštine…",
+    allMunis: "Sve opštine", belgrade: "Beograd", rest: "Ostala Srbija", warning: "⚠ Vaša ulica",
+    today: "Danas", tomorrow: "Sutra", loading: "Učitavanje…", updated: "Poslednje provereno",
+    stale: "⚠ Podaci su možda zastareli. Proverite zvanični sajt.",
+    partial: "⚠ Neke stranice nisu učitane, spisak može biti nepotpun.",
+    loadError: "Podaci još nisu dostupni. Pokrenite GitHub Actions i osvežite stranicu.",
+    empty: "Nema najavljenih isključenja za ovaj izbor. To ne isključuje iznenadni kvar.",
+    source: "Zvanični izvor", howTitle: "Obaveštenja na telefonu za 30 sekundi",
+    step1: "Instalirajte besplatnu aplikaciju ntfy:", step2: "Dodirnite „+“ (Subscribe to topic).",
+    step3: "Upišite temu i potvrdite:", step4: "Dozvolite obaveštenja. Filtere (opštine i ulice) za ovu temu određuje vlasnik sajta.",
+    copy: "Kopiraj", copied: "Kopirano", openWeb: "Otvori u pregledaču", close: "Zatvori",
+    noTopic: "Vlasnik sajta nije objavio javnu temu.",
+    askStreet: "Ulica i naselje (bez kućnog broja, prijava je javna):",
+    noRepo: "Adresa GitHub repozitorijuma nije poznata. Pozovite 0800 360 300.",
+    disclaimer: "Nezvanični projekat otvorenog koda, nije povezan sa Elektrodistribucijom Srbije. Merodavan je zvanični sajt."
+  },
+  en: {
+    notify: "Notifications", suddenTitle: "Sudden outage?",
+    suddenText: "Elektrodistribucija does not publish a live feed of sudden faults (kvarovi). This site only lists planned works. If your power is out, call the fault line.",
+    allSerbia: "All Serbia (free)", cityNotices: "beograd.rs service notices",
+    edsReport: "EDS fault reporting", reportBtn: "Report an outage in my street",
+    myStreets: "My streets", myStreetsHint: "Saved in this browser only. Does not change push alerts.",
+    add: "Add", remove: "Remove", streetPh: "e.g. Miloša Obrenovića", search: "Search street, settlement, municipality…",
+    allMunis: "All municipalities", belgrade: "Belgrade", rest: "Rest of Serbia", warning: "⚠ Your street",
+    today: "Today", tomorrow: "Tomorrow", loading: "Loading…", updated: "Last checked",
+    stale: "⚠ Data may be out of date. Check the official site.",
+    partial: "⚠ Some pages failed to load, so the list may be incomplete.",
+    loadError: "No data yet. Run the GitHub Actions workflow, then reload.",
+    empty: "No planned outages for this selection. A sudden fault is still possible.",
+    source: "Official source", howTitle: "Phone alerts in 30 seconds",
+    step1: "Install the free ntfy app:", step2: "Tap “+” (Subscribe to topic).",
+    step3: "Enter this topic and confirm:", step4: "Allow notifications. The site owner sets which municipalities and streets this topic covers.",
+    copy: "Copy", copied: "Copied", openWeb: "Open in browser", close: "Close",
+    noTopic: "The site owner has not published a public topic.",
+    askStreet: "Street and settlement (no house number, the report is public):",
+    noRepo: "The GitHub repository address is unknown. Call 0800 360 300.",
+    disclaimer: "Unofficial open-source project, not affiliated with Elektrodistribucija Srbije. The official site is authoritative."
+  }
+};
+
+const BELGRADE = "Barajevo,Čukarica,Grocka,Lazarevac,Mladenovac,Novi Beograd,Obrenovac,Palilula,Rakovica,Savski venac,Sopot,Stari grad,Surčin,Voždovac,Vračar,Zemun,Zvezdara".split(",");
+const SERBIA = ("Ada,Aleksandrovac,Aleksinac,Alibunar,Apatin,Aranđelovac,Arilje,Babušnica,Bač,Bačka Palanka,Bačka Topola,Bački Petrovac,Bajina Bašta,Batočina,Bečej,Bela Crkva,Bela Palanka,Beočin,Blace,Bogatić,Bojnik,Boljevac,Bor,Bosilegrad,Brus,Bujanovac,Crna Trava,Crveni Krst,Čačak,Čajetina,Čoka,Ćićevac,Ćuprija,Despotovac,Dimitrovgrad,Doljevac,Gadžin Han,Golubac,Gornji Milanovac,Inđija,Irig,Ivanjica,Jagodina,Kanjiža,Kikinda,Kladovo,Knić,Knjaževac,Koceljeva,Kosjerić,Kovačica,Kovin,Kragujevac,Kraljevo,Krupanj,Kruševac,Kučevo,Kula,Kuršumlija,Lajkovac,Lapovo,Lebane,Leskovac,Ljig,Ljubovija,Loznica,Lučani,Majdanpek,Mali Iđoš,Mali Zvornik,Malo Crniće,Medijana,Medveđa,Merošina,Mionica,Negotin,Niška Banja,Nova Crnja,Nova Varoš,Novi Bečej,Novi Kneževac,Novi Pazar,Novi Sad,Odžaci,Opovo,Osečina,Palilula,Pančevo,Pantelej,Paraćin,Petrovac na Mlavi,Petrovaradin,Pećinci,Pirot,Plandište,Požarevac,Požega,Preševo,Priboj,Prijepolje,Prokuplje,Rača,Raška,Ražanj,Rekovac,Ruma,Senta,Sečanj,Sjenica,Smederevo,Smederevska Palanka,Sokobanja,Sombor,Srbobran,Sremska Mitrovica,Sremski Karlovci,Stara Pazova,Subotica,Surdulica,Svilajnac,Svrljig,Šabac,Šid,Temerin,Titel,Topola,Trgovište,Trstenik,Tutin,Ub,Užice,Valjevo,Varvarin,Velika Plana,Veliko Gradište,Vladičin Han,Vladimirci,Vlasotince,Vranje,Vrbas,Vrnjačka Banja,Vršac,Zaječar,Žabalj,Žabari,Žagubica,Žitište,Žitorađa,Kostolac,Vranjska Banja,Sevojno").split(",");
+
+const CYR = "абвгдђежзијклљмнњопрстћуфхцчџш";
+const LAT = "a,b,v,g,d,đ,e,ž,z,i,j,k,l,lj,m,n,nj,o,p,r,s,t,ć,u,f,h,c,č,dž,š".split(",");
+const CYR_MAP = Object.fromEntries([...CYR].map((c, i) => [c, LAT[i]]));
+
+/** Lowercase Latin without diacritics, so both alphabets (and "cukarica") match. */
+function fold(text) {
+  return [...String(text).toLowerCase()].map(c => CYR_MAP[c] ?? c).join("")
+    .replace(/đ/g, "dj").replace(/[čć]/g, "c").replace(/š/g, "s").replace(/ž/g, "z")
+    .replace(/\s+/g, " ").trim();
+}
+
+const $ = id => document.getElementById(id);
+const store = {
+  get(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } },
+  set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} }
+};
+
+let lang = store.get("lang", "sr") === "en" ? "en" : "sr";
+let streets = store.get("myStreets", []);
+if (!Array.isArray(streets)) streets = [];
+let data = null, loadFailed = false;
+const t = key => I18N[lang][key];
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+/** Today's date in Belgrade as YYYY-MM-DD, whatever the visitor's time zone. */
+const belgradeDate = (offsetDays = 0) =>
+  new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Belgrade" })
+    .format(new Date(Date.now() + offsetDays * 864e5));
+
+function dayName(iso) {
+  const nice = new Date(iso + "T12:00:00").toLocaleDateString(lang === "en" ? "en-GB" : "sr-Latn-RS",
+    { weekday: "long", day: "numeric", month: "long" });
+  if (iso === belgradeDate()) return `${t("today")} – ${nice}`;
+  if (iso === belgradeDate(1)) return `${t("tomorrow")} – ${nice}`;
+  return nice;
+}
+
+const isMine = outage => {
+  const hay = " " + fold(outage.streets_latin).replace(/[^a-z0-9]+/g, " ") + " ";
+  return streets.some(s => hay.includes(" " + fold(s).replace(/[^a-z0-9]+/g, " ").trim() + " "));
+};
+
+function fillMunicipalities() {
+  const select = $("muni"), chosen = select.value || store.get("muni", "");
+  select.replaceChildren(new Option(t("allMunis"), ""));
+  const found = (data?.outages ?? []).map(o => o.municipality);
+  const unique = names => [...new Map(names.map(n => [fold(n), n])).values()]
+    .sort((a, b) => a.localeCompare(b, "sr-Latn"));
+  const belgradeKeys = new Set(BELGRADE.map(fold));
+  const groups = [
+    [t("belgrade"), unique(BELGRADE)],
+    [t("rest"), unique([...SERBIA, ...found.filter(n => !belgradeKeys.has(fold(n)))])]
+  ];
+  for (const [label, names] of groups) {
+    const group = el("optgroup");
+    group.label = label;
+    names.forEach(n => group.append(new Option(n, fold(n))));
+    select.append(group);
+  }
+  select.value = chosen;
+  if (select.selectedIndex < 0) select.value = "";
+}
+
+function card(outage, mine) {
+  const box = el("article", "card" + (mine ? " !border-2 !border-red-500" : ""));
+  if (mine) box.append(el("span", "inline-block mb-2 rounded bg-red-600 text-white text-xs font-bold px-2 py-1", t("warning")));
+  const head = el("div", "flex flex-wrap justify-between gap-2");
+  head.append(el("h3", "font-bold", `${outage.municipality} · ${outage.region}`),
+              el("span", "font-mono text-sm", outage.time_window));
+  const list = el("ul", "mt-2 text-sm space-y-1");
+  outage.streets.forEach(s => list.append(el("li", "", toLatin(s))));
+  const link = el("a", "inline-block mt-2 text-xs underline text-slate-500", t("source"));
+  if (/^https:\/\//.test(outage.source_url)) link.href = outage.source_url;
+  link.target = "_blank";
+  link.rel = "noopener";
+  box.append(head, el("p", "text-xs text-slate-500", dayName(outage.date)), list, link);
+  return box;
+}
+
+/** Cyrillic to Latin for display, keeping capital letters. */
+function toLatin(text) {
+  return [...text].map(c => {
+    const lat = CYR_MAP[c.toLowerCase()];
+    if (!lat) return c;
+    return c === c.toLowerCase() ? lat : lat.toUpperCase();
+  }).join("");
+}
+
+function render() {
+  if (!data) {
+    $("status").textContent = t(loadFailed ? "loadError" : "loading");
+    return;
+  }
+  const query = fold($("search").value), muni = $("muni").value;
+  const list = data.outages
+    .filter(o => o.date >= belgradeDate())
+    .filter(o => !muni || fold(o.municipality) === muni)
+    .filter(o => !query || fold(`${o.municipality} ${o.region} ${o.streets_latin}`).includes(query))
+    .map(o => ({ o, mine: isMine(o) }))
+    .sort((a, b) => b.mine - a.mine || (a.o.date + a.o.time_window).localeCompare(b.o.date + b.o.time_window));
+
+  const checked = data.last_success ? new Date(data.last_success) : null;
+  const parts = [`${t("updated")}: ${checked ? checked.toLocaleString(lang === "en" ? "en-GB" : "sr-Latn-RS", { timeZone: "Europe/Belgrade" }) : "—"}`];
+  if (!checked || Date.now() - checked > 6 * 36e5) parts.push(t("stale"));
+  else if (data.failed_pages) parts.push(t("partial"));
+  $("status").textContent = parts.join(" · ");
+
+  $("results").replaceChildren(...(list.length
+    ? list.map(x => card(x.o, x.mine))
+    : [el("p", "card text-center", t("empty"))]));
+}
+
+function renderStreets() {
+  $("streetList").replaceChildren(...streets.map((street, i) => {
+    const item = el("li"), button = el("button", "btn !py-1", `${street} ✕`);
+    button.type = "button";
+    button.setAttribute("aria-label", `${t("remove")} ${street}`);
+    button.onclick = () => { streets.splice(i, 1); store.set("myStreets", streets); renderStreets(); render(); };
+    item.append(button);
+    return item;
+  }));
+}
+
+function applyLanguage() {
+  document.documentElement.lang = lang === "en" ? "en" : "sr-Latn";
+  document.querySelectorAll("[data-i18n]").forEach(n => { n.textContent = t(n.dataset.i18n); });
+  $("search").placeholder = t("search");
+  $("streetInput").placeholder = t("streetPh");
+  $("langBtn").textContent = lang === "sr" ? "EN" : "SR";
+  fillMunicipalities();
+  renderStreets();
+  render();
+}
+
+/** owner/repo from the data file, or guessed from a *.github.io address. */
+function repository() {
+  if (/^[\w.-]+\/[\w.-]+$/.test(data?.repository ?? "")) return data.repository;
+  const host = location.hostname.match(/^([\w-]+)\.github\.io$/);
+  if (!host) return "";
+  return `${host[1]}/${location.pathname.split("/")[1] || location.hostname}`;
+}
+
+$("reportBtn").onclick = () => {
+  const repo = repository();
+  if (!repo) return alert(t("noRepo"));
+  const street = prompt(t("askStreet"), streets[0] ?? "");
+  if (!street?.trim()) return;
+  const muni = $("muni").selectedOptions[0];
+  const params = new URLSearchParams({
+    title: `Nestanak struje: ${street.trim()}${muni?.value ? ", " + muni.text : ""}`,
+    body: `Ulica/naselje: ${street.trim()}\nOpština: ${muni?.value ? muni.text : ""}\nVreme: ${new Date().toLocaleString("sr-Latn-RS", { timeZone: "Europe/Belgrade" })}\n\nDa li ste pozvali 0800 360 300? \n`
+  });
+  window.open(`https://github.com/${repo}/issues/new?${params}`, "_blank", "noopener");
+};
+
+$("notifyBtn").onclick = () => {
+  const topic = data?.ntfy_topic ?? "";
+  $("topicBox").classList.toggle("hidden", !topic);
+  $("noTopic").classList.toggle("hidden", !!topic);
+  $("topic").textContent = topic;
+  $("topicLink").href = `https://ntfy.sh/${encodeURIComponent(topic)}`;
+  $("notifyDialog").showModal();
+};
+$("copyBtn").onclick = async () => {
+  try { await navigator.clipboard.writeText($("topic").textContent); $("copyBtn").textContent = t("copied"); } catch {}
+};
+$("streetForm").onsubmit = event => {
+  event.preventDefault();
+  const value = $("streetInput").value.trim();
+  if (fold(value).length > 2 && !streets.some(s => fold(s) === fold(value))) {
+    streets.push(value);
+    store.set("myStreets", streets);
+  }
+  $("streetInput").value = "";
+  renderStreets();
+  render();
+};
+$("search").oninput = render;
+$("muni").onchange = () => { store.set("muni", $("muni").value); render(); };
+$("langBtn").onclick = () => { lang = lang === "sr" ? "en" : "sr"; store.set("lang", lang); applyLanguage(); };
+$("themeBtn").onclick = () => {
+  const dark = document.documentElement.classList.toggle("dark");
+  try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch {}
+};
+
+async function load() {
+  try {
+    const response = await fetch("data/outages.json", { cache: "no-store" });
+    if (!response.ok) throw new Error(response.status);
+    data = await response.json();
+  } catch {
+    loadFailed = true;
+  }
+  applyLanguage();
+}
+
+applyLanguage();
+load();
+setInterval(load, 15 * 60 * 1000);
+</script>
+</body>
+</html>
