@@ -67,7 +67,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir -p _site/data
-          cp index.html _site/
+          cp index.html sw.js manifest.webmanifest icon.png _site/
           cp data/outages.json _site/data/
 
       - uses: actions/upload-pages-artifact@v5
