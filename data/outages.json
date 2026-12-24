@@ -1,6 +1,6 @@
 {
- "last_updated": "2026-12-24T11:59:53+01:00",
- "last_success": "2026-12-24T11:59:53+01:00",
+ "last_updated": "2026-12-24T18:58:26+01:00",
+ "last_success": "2026-12-24T18:58:26+01:00",
  "failed_pages": 0,
  "repository": "hela002/srbija-struja",
  "ntfy_topic": "",
@@ -50,21 +50,6 @@
    ],
    "streets_latin": "Naselje ŠEPŠIN: MLINSKA: 22, ŠEPŠIN: 9,109,115,",
    "streets_cyrillic": "Насеље ШЕПШИН: МЛИНСКА: 22, ШЕПШИН: 9,109,115,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-  },
-  {
-   "id": "abb0883f1295a5ca21f1202a082610ae96ef6b4d21473ca548f52dff2d00023d",
-   "date": "2026-12-24",
-   "day_label": "Danas",
-   "region": "Beograd",
-   "municipality": "Palilula",
-   "time_window": "09:00 - 15:00",
-   "streets_raw": "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б,",
-   "streets": [
-    "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б"
-   ],
-   "streets_latin": "Naselje BG-KRNJAČA: PARTIZANSKI BLOK ULICA 1: 8B,",
-   "streets_cyrillic": "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б,",
    "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
@@ -137,6 +122,21 @@
    "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
+   "id": "af02139fbbb90e23636ea4d9e7107ee097d1613044733da789f61bf0c4841d3e",
+   "date": "2026-12-25",
+   "day_label": "Sutra",
+   "region": "Beograd",
+   "municipality": "Lazarevac",
+   "time_window": "09:00 - 11:00",
+   "streets_raw": "Насеље Велики Црљени засеок Луг.",
+   "streets": [
+    "Насеље Велики Црљени засеок Луг."
+   ],
+   "streets_latin": "Naselje Veliki Crljeni zaseok Lug.",
+   "streets_cyrillic": "Насеље Велики Црљени засеок Луг.",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+  },
+  {
    "id": "bb0c6d05bc8d35809fc354f36b097d6ec4808e9d504f5983cdaa1645bf14e318",
    "date": "2026-12-25",
    "day_label": "Sutra",
@@ -153,21 +153,6 @@
    ],
    "streets_latin": "Naselje Dren: Cara Uroša, Zmaj Jovina, Topličin venac, Dositejeva, Kumanovska (zaseok prema Školi).",
    "streets_cyrillic": "Насеље Дрен: Цара Уроша, Змај Јовина, Топличин венац, Доситејева, Кумановска (засеок према Школи).",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
-  },
-  {
-   "id": "af02139fbbb90e23636ea4d9e7107ee097d1613044733da789f61bf0c4841d3e",
-   "date": "2026-12-25",
-   "day_label": "Sutra",
-   "region": "Beograd",
-   "municipality": "Lazarevac",
-   "time_window": "09:00 - 11:00",
-   "streets_raw": "Насеље Велики Црљени засеок Луг.",
-   "streets": [
-    "Насеље Велики Црљени засеок Луг."
-   ],
-   "streets_latin": "Naselje Veliki Crljeni zaseok Lug.",
-   "streets_cyrillic": "Насеље Велики Црљени засеок Луг.",
    "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
@@ -258,6 +243,21 @@
    "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
+   "id": "2776aff018bd5f0f6bc366b5e6282eae555eb690fa6ef20ae1cadc9a07c306d6",
+   "date": "2026-12-25",
+   "day_label": "Sutra",
+   "region": "Beograd",
+   "municipality": "Voždovac",
+   "time_window": "08:30 - 14:00",
+   "streets_raw": "Насеље М.МОКРИ ЛУГ: БРАЋЕ МИЛИЋ: 5,",
+   "streets": [
+    "Насеље М.МОКРИ ЛУГ: БРАЋЕ МИЛИЋ: 5"
+   ],
+   "streets_latin": "Naselje M.MOKRI LUG: BRAĆE MILIĆ: 5,",
+   "streets_cyrillic": "Насеље М.МОКРИ ЛУГ: БРАЋЕ МИЛИЋ: 5,",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+  },
+  {
    "id": "f84f6eb7eaa7760e9739ced3aed6e905fb126db65137625ca04ea1015f3c69fb",
    "date": "2026-12-25",
    "day_label": "Sutra",
@@ -271,6 +271,32 @@
    ],
    "streets_latin": "MILEŠEVSKA: BB, TOMAŠA JEŽA: 2-6,14,",
    "streets_cyrillic": "МИЛЕШЕВСКА: ББ, ТОМАША ЈЕЖА: 2-6,14,",
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+  },
+  {
+   "id": "5f1064a2ff74e2cf3730e98621aa7346471c98efd57bdedb15f5ea8c3063f651",
+   "date": "2026-12-25",
+   "day_label": "Sutra",
+   "region": "Beograd",
+   "municipality": "Zvezdara",
+   "time_window": "08:30 - 14:00",
+   "streets_raw": "БУЛ КРАЉ.АЛЕКСАНДРА: 636-638А,642-642,650-656Б,543-561А, СПОМЕНКА ГОСТИЋА: 2-24, ВЛАДИКЕ НИКОЛАЈА ВЕЛИМИРОВИЋА: 2-16,28-30,34-44,1-3,13-17,31-33, Насеље М.МОКРИ ЛУГ: БЕКЕРЕЛОВА: 2-16А,20-24,28,1А-1Г,5-17, ДВАДЕСЕТСЕДМОГ МАРТА: 24-38,17Б-19, НАРОДНОГ ФРОНТА: 108А-122,134А-136,55-81Е, ПАРТИЗАНСКА: 14-54,19-31,35-37,41-55,61-63, ПИРАНДЕЛОВА: 24-24А,2А-20А,26-34,38,44-54,1-3Б,7-17, РАДЕ КОНДИЋА: 8А-10Ж,24,1,5А-5Б, СМЕДЕРЕВСКИ ПУТ: 2-4Ф,1-3А, ЖИКИНА: 2-24Б,1-23, Насеље В.МОКРИ ЛУГ: НИКОЛЕ ГРУЛОВИЋА: 72-92,100,53,69А-79,",
+   "streets": [
+    "БУЛ КРАЉ.АЛЕКСАНДРА: 636-638А, 642-642, 650-656Б, 543-561А",
+    "СПОМЕНКА ГОСТИЋА: 2-24",
+    "ВЛАДИКЕ НИКОЛАЈА ВЕЛИМИРОВИЋА: 2-16, 28-30, 34-44, 1-3, 13-17, 31-33",
+    "Насеље М.МОКРИ ЛУГ: БЕКЕРЕЛОВА: 2-16А, 20-24, 28, 1А-1Г, 5-17",
+    "ДВАДЕСЕТСЕДМОГ МАРТА: 24-38, 17Б-19",
+    "НАРОДНОГ ФРОНТА: 108А-122, 134А-136, 55-81Е",
+    "ПАРТИЗАНСКА: 14-54, 19-31, 35-37, 41-55, 61-63",
+    "ПИРАНДЕЛОВА: 24-24А, 2А-20А, 26-34, 38, 44-54, 1-3Б, 7-17",
+    "РАДЕ КОНДИЋА: 8А-10Ж, 24, 1, 5А-5Б",
+    "СМЕДЕРЕВСКИ ПУТ: 2-4Ф, 1-3А",
+    "ЖИКИНА: 2-24Б, 1-23",
+    "Насеље В.МОКРИ ЛУГ: НИКОЛЕ ГРУЛОВИЋА: 72-92, 100, 53, 69А-79"
+   ],
+   "streets_latin": "BUL KRALj.ALEKSANDRA: 636-638A,642-642,650-656B,543-561A, SPOMENKA GOSTIĆA: 2-24, VLADIKE NIKOLAJA VELIMIROVIĆA: 2-16,28-30,34-44,1-3,13-17,31-33, Naselje M.MOKRI LUG: BEKERELOVA: 2-16A,20-24,28,1A-1G,5-17, DVADESETSEDMOG MARTA: 24-38,17B-19, NARODNOG FRONTA: 108A-122,134A-136,55-81E, PARTIZANSKA: 14-54,19-31,35-37,41-55,61-63, PIRANDELOVA: 24-24A,2A-20A,26-34,38,44-54,1-3B,7-17, RADE KONDIĆA: 8A-10Ž,24,1,5A-5B, SMEDEREVSKI PUT: 2-4F,1-3A, ŽIKINA: 2-24B,1-23, Naselje V.MOKRI LUG: NIKOLE GRULOVIĆA: 72-92,100,53,69A-79,",
+   "streets_cyrillic": "БУЛ КРАЉ.АЛЕКСАНДРА: 636-638А,642-642,650-656Б,543-561А, СПОМЕНКА ГОСТИЋА: 2-24, ВЛАДИКЕ НИКОЛАЈА ВЕЛИМИРОВИЋА: 2-16,28-30,34-44,1-3,13-17,31-33, Насеље М.МОКРИ ЛУГ: БЕКЕРЕЛОВА: 2-16А,20-24,28,1А-1Г,5-17, ДВАДЕСЕТСЕДМОГ МАРТА: 24-38,17Б-19, НАРОДНОГ ФРОНТА: 108А-122,134А-136,55-81Е, ПАРТИЗАНСКА: 14-54,19-31,35-37,41-55,61-63, ПИРАНДЕЛОВА: 24-24А,2А-20А,26-34,38,44-54,1-3Б,7-17, РАДЕ КОНДИЋА: 8А-10Ж,24,1,5А-5Б, СМЕДЕРЕВСКИ ПУТ: 2-4Ф,1-3А, ЖИКИНА: 2-24Б,1-23, Насеље В.МОКРИ ЛУГ: НИКОЛЕ ГРУЛОВИЋА: 72-92,100,53,69А-79,",
    "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
   },
   {
@@ -322,6 +348,7 @@
  ],
  "seen": {
   "05c9d4dc6e8544842063c5cdd275970bb2c21f3d9d42cff86b6b046f3b197598": "2026-12-24",
+  "2776aff018bd5f0f6bc366b5e6282eae555eb690fa6ef20ae1cadc9a07c306d6": "2026-12-25",
   "2a8d5f890370dc653ef194189a8c4f32e3c0b0231e3f5aff2bbdc303298a7bea": "2026-12-25",
   "2ad1ef01a7e925c428f342654bb7e1f41c2a3d10cf654cf2911b74e9f0c0c100": "2026-12-26",
   "2d5d14d558bb007b06a03026979aa20a182e94e214a564462de930fd2d3b83c0": "2026-12-24",
@@ -329,6 +356,7 @@
   "40d890f1eb865c461a8ed00dade6dd16b83e56387ffed38afa326f94472b221b": "2026-12-25",
   "540b8459a55618e9023e10b8690f9cfb7d2662bcf0f859a7a5e9c998e03ce596": "2026-12-25",
   "58581a6dbc585bcecb5ef0eaa8b3b8a1697f0ecde6ffd0417b5fb015e7292d5e": "2026-12-25",
+  "5f1064a2ff74e2cf3730e98621aa7346471c98efd57bdedb15f5ea8c3063f651": "2026-12-25",
   "86df817e0205ad5d743dd5fdc6540da549e0bb6f96c0324ca662a371b5309d88": "2026-12-26",
   "91f32ff65f57e827e1d0c3803a5d104fd65f1149a80fc9b4836ba7eabe8497a5": "2026-12-24",
   "a7c3cf344fbd10c65d1509ecef86d2405779cf2cc9d039934971e7f7077b9c60": "2026-12-25",
