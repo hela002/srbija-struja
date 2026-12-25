@@ -1,111 +1,15 @@
 {
- "last_updated": "2026-12-24T23:27:11+01:00",
- "last_success": "2026-12-24T23:27:11+01:00",
+ "last_updated": "2026-12-25T04:34:13+01:00",
+ "last_success": "2026-12-25T04:34:13+01:00",
  "failed_pages": 0,
  "repository": "hela002/srbija-struja",
  "ntfy_topic": "",
  "seeded": true,
  "outages": [
   {
-   "id": "dbaab336541c4d63d62b14b52a36dffbdd528bc03bb0d0db6d2e851590d6abc6",
-   "date": "2026-12-24",
-   "day_label": "Danas",
-   "region": "Beograd",
-   "municipality": "Lazarevac",
-   "time_window": "08:00 - 15:00",
-   "streets_raw": "Насеље Стара Очага-према бензинској пумпи.",
-   "streets": [
-    "Насеље Стара Очага-према бензинској пумпи."
-   ],
-   "streets_latin": "Naselje Stara Očaga-prema benzinskoj pumpi.",
-   "streets_cyrillic": "Насеље Стара Очага-према бензинској пумпи.",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-  },
-  {
-   "id": "36ce8cb64f575dc1e916e15c1403730f5be3de1553dde1cfc06d7c1df1bdd750",
-   "date": "2026-12-24",
-   "day_label": "Danas",
-   "region": "Beograd",
-   "municipality": "Lazarevac",
-   "time_window": "09:00 - 14:00",
-   "streets_raw": "Насеље Барошевац засеок Страна.",
-   "streets": [
-    "Насеље Барошевац засеок Страна."
-   ],
-   "streets_latin": "Naselje Baroševac zaseok Strana.",
-   "streets_cyrillic": "Насеље Барошевац засеок Страна.",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-  },
-  {
-   "id": "05c9d4dc6e8544842063c5cdd275970bb2c21f3d9d42cff86b6b046f3b197598",
-   "date": "2026-12-24",
-   "day_label": "Danas",
-   "region": "Beograd",
-   "municipality": "Mladenovac",
-   "time_window": "09:00 - 16:00",
-   "streets_raw": "Насеље ШЕПШИН: МЛИНСКА: 22, ШЕПШИН: 9,109,115,",
-   "streets": [
-    "Насеље ШЕПШИН: МЛИНСКА: 22",
-    "ШЕПШИН: 9, 109, 115"
-   ],
-   "streets_latin": "Naselje ŠEPŠIN: MLINSKA: 22, ŠEPŠIN: 9,109,115,",
-   "streets_cyrillic": "Насеље ШЕПШИН: МЛИНСКА: 22, ШЕПШИН: 9,109,115,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-  },
-  {
-   "id": "91f32ff65f57e827e1d0c3803a5d104fd65f1149a80fc9b4836ba7eabe8497a5",
-   "date": "2026-12-24",
-   "day_label": "Danas",
-   "region": "Beograd",
-   "municipality": "Palilula",
-   "time_window": "11:00 - 14:00",
-   "streets_raw": "Насеље БГ-КРЊАЧА: ПАНЧЕВАЧКИ ПУТ: 148А-150,121-127А,131-137,",
-   "streets": [
-    "Насеље БГ-КРЊАЧА: ПАНЧЕВАЧКИ ПУТ: 148А-150, 121-127А, 131-137"
-   ],
-   "streets_latin": "Naselje BG-KRNJAČA: PANČEVAČKI PUT: 148A-150,121-127A,131-137,",
-   "streets_cyrillic": "Насеље БГ-КРЊАЧА: ПАНЧЕВАЧКИ ПУТ: 148А-150,121-127А,131-137,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-  },
-  {
-   "id": "2d5d14d558bb007b06a03026979aa20a182e94e214a564462de930fd2d3b83c0",
-   "date": "2026-12-24",
-   "day_label": "Danas",
-   "region": "Beograd",
-   "municipality": "Vračar",
-   "time_window": "08:30 - 14:00",
-   "streets_raw": "БУЛ КРАЉ.АЛЕКСАНДРА: 92,98-122, ГОЛСВОРДИЈЕВА: 29,33-33,37, ХАЏИ-ЂЕРИНА: 10-14,22-22,11-21,29-33, МЛАТИШУМИНА: 6А, МОЛЕРОВА: 86-88, ТРНСКА: 32,21,",
-   "streets": [
-    "БУЛ КРАЉ.АЛЕКСАНДРА: 92, 98-122",
-    "ГОЛСВОРДИЈЕВА: 29, 33-33, 37",
-    "ХАЏИ-ЂЕРИНА: 10-14, 22-22, 11-21, 29-33",
-    "МЛАТИШУМИНА: 6А",
-    "МОЛЕРОВА: 86-88",
-    "ТРНСКА: 32, 21"
-   ],
-   "streets_latin": "BUL KRALj.ALEKSANDRA: 92,98-122, GOLSVORDIJEVA: 29,33-33,37, HADŽI-ĐERINA: 10-14,22-22,11-21,29-33, MLATIŠUMINA: 6A, MOLEROVA: 86-88, TRNSKA: 32,21,",
-   "streets_cyrillic": "БУЛ КРАЉ.АЛЕКСАНДРА: 92,98-122, ГОЛСВОРДИЈЕВА: 29,33-33,37, ХАЏИ-ЂЕРИНА: 10-14,22-22,11-21,29-33, МЛАТИШУМИНА: 6А, МОЛЕРОВА: 86-88, ТРНСКА: 32,21,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-  },
-  {
-   "id": "b1dbbeaaa002e98e4f468b16d3874f073c2cc98d95219b1fcf7d347d0a1f5555",
-   "date": "2026-12-24",
-   "day_label": "Danas",
-   "region": "Beograd",
-   "municipality": "Vračar",
-   "time_window": "09:00 - 15:00",
-   "streets_raw": "КРУНСКА: 61-63Ф/8,",
-   "streets": [
-    "КРУНСКА: 61-63Ф/8"
-   ],
-   "streets_latin": "KRUNSKA: 61-63F/8,",
-   "streets_cyrillic": "КРУНСКА: 61-63Ф/8,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-  },
-  {
    "id": "ad635ba9d93abe6f35ff4a0f2bad9141fff4416e3a4c53d7bf706008703a43e6",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Lazarevac",
    "time_window": "08:00 - 10:00",
@@ -124,7 +28,7 @@
   {
    "id": "af02139fbbb90e23636ea4d9e7107ee097d1613044733da789f61bf0c4841d3e",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Lazarevac",
    "time_window": "09:00 - 11:00",
@@ -139,7 +43,7 @@
   {
    "id": "bb0c6d05bc8d35809fc354f36b097d6ec4808e9d504f5983cdaa1645bf14e318",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Lazarevac",
    "time_window": "09:00 - 11:00",
@@ -158,7 +62,7 @@
   {
    "id": "40d890f1eb865c461a8ed00dade6dd16b83e56387ffed38afa326f94472b221b",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Lazarevac",
    "time_window": "09:00 - 14:00",
@@ -178,7 +82,7 @@
   {
    "id": "a7c3cf344fbd10c65d1509ecef86d2405779cf2cc9d039934971e7f7077b9c60",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Lazarevac",
    "time_window": "09:00 - 15:00",
@@ -193,7 +97,7 @@
   {
    "id": "2a8d5f890370dc653ef194189a8c4f32e3c0b0231e3f5aff2bbdc303298a7bea",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Lazarevac",
    "time_window": "10:00 - 15:00",
@@ -210,7 +114,7 @@
   {
    "id": "540b8459a55618e9023e10b8690f9cfb7d2662bcf0f859a7a5e9c998e03ce596",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Lazarevac",
    "time_window": "12:00 - 13:00",
@@ -225,7 +129,7 @@
   {
    "id": "58581a6dbc585bcecb5ef0eaa8b3b8a1697f0ecde6ffd0417b5fb015e7292d5e",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Mladenovac",
    "time_window": "09:00 - 16:00",
@@ -245,7 +149,7 @@
   {
    "id": "2776aff018bd5f0f6bc366b5e6282eae555eb690fa6ef20ae1cadc9a07c306d6",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Voždovac",
    "time_window": "08:30 - 14:00",
@@ -260,7 +164,7 @@
   {
    "id": "f84f6eb7eaa7760e9739ced3aed6e905fb126db65137625ca04ea1015f3c69fb",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Vračar",
    "time_window": "09:00 - 11:00",
@@ -276,7 +180,7 @@
   {
    "id": "5f1064a2ff74e2cf3730e98621aa7346471c98efd57bdedb15f5ea8c3063f651",
    "date": "2026-12-25",
-   "day_label": "Sutra",
+   "day_label": "Danas",
    "region": "Beograd",
    "municipality": "Zvezdara",
    "time_window": "08:30 - 14:00",
@@ -302,7 +206,7 @@
   {
    "id": "2ad1ef01a7e925c428f342654bb7e1f41c2a3d10cf654cf2911b74e9f0c0c100",
    "date": "2026-12-26",
-   "day_label": "Prekosutra",
+   "day_label": "Sutra",
    "region": "Beograd",
    "municipality": "Surčin",
    "time_window": "09:00 - 15:00",
@@ -331,7 +235,7 @@
   {
    "id": "86df817e0205ad5d743dd5fdc6540da549e0bb6f96c0324ca662a371b5309d88",
    "date": "2026-12-26",
-   "day_label": "Prekosutra",
+   "day_label": "Sutra",
    "region": "Beograd",
    "municipality": "Voždovac",
    "time_window": "09:00 - 17:00",
@@ -347,25 +251,18 @@
   }
  ],
  "seen": {
-  "05c9d4dc6e8544842063c5cdd275970bb2c21f3d9d42cff86b6b046f3b197598": "2026-12-24",
   "2776aff018bd5f0f6bc366b5e6282eae555eb690fa6ef20ae1cadc9a07c306d6": "2026-12-25",
   "2a8d5f890370dc653ef194189a8c4f32e3c0b0231e3f5aff2bbdc303298a7bea": "2026-12-25",
   "2ad1ef01a7e925c428f342654bb7e1f41c2a3d10cf654cf2911b74e9f0c0c100": "2026-12-26",
-  "2d5d14d558bb007b06a03026979aa20a182e94e214a564462de930fd2d3b83c0": "2026-12-24",
-  "36ce8cb64f575dc1e916e15c1403730f5be3de1553dde1cfc06d7c1df1bdd750": "2026-12-24",
   "40d890f1eb865c461a8ed00dade6dd16b83e56387ffed38afa326f94472b221b": "2026-12-25",
   "540b8459a55618e9023e10b8690f9cfb7d2662bcf0f859a7a5e9c998e03ce596": "2026-12-25",
   "58581a6dbc585bcecb5ef0eaa8b3b8a1697f0ecde6ffd0417b5fb015e7292d5e": "2026-12-25",
   "5f1064a2ff74e2cf3730e98621aa7346471c98efd57bdedb15f5ea8c3063f651": "2026-12-25",
   "86df817e0205ad5d743dd5fdc6540da549e0bb6f96c0324ca662a371b5309d88": "2026-12-26",
-  "91f32ff65f57e827e1d0c3803a5d104fd65f1149a80fc9b4836ba7eabe8497a5": "2026-12-24",
   "a7c3cf344fbd10c65d1509ecef86d2405779cf2cc9d039934971e7f7077b9c60": "2026-12-25",
-  "abb0883f1295a5ca21f1202a082610ae96ef6b4d21473ca548f52dff2d00023d": "2026-12-24",
   "ad635ba9d93abe6f35ff4a0f2bad9141fff4416e3a4c53d7bf706008703a43e6": "2026-12-25",
   "af02139fbbb90e23636ea4d9e7107ee097d1613044733da789f61bf0c4841d3e": "2026-12-25",
-  "b1dbbeaaa002e98e4f468b16d3874f073c2cc98d95219b1fcf7d347d0a1f5555": "2026-12-24",
   "bb0c6d05bc8d35809fc354f36b097d6ec4808e9d504f5983cdaa1645bf14e318": "2026-12-25",
-  "dbaab336541c4d63d62b14b52a36dffbdd528bc03bb0d0db6d2e851590d6abc6": "2026-12-24",
   "f84f6eb7eaa7760e9739ced3aed6e905fb126db65137625ca04ea1015f3c69fb": "2026-12-25"
  }
 }
