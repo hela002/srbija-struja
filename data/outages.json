@@ -1,6 +1,6 @@
 {
- "last_updated": "2026-12-30T03:21:17+01:00",
- "last_success": "2026-12-30T03:21:17+01:00",
+ "last_updated": "2026-12-30T12:23:48+01:00",
+ "last_success": "2026-12-30T12:23:48+01:00",
  "failed_pages": 0,
  "repository": "hela002/srbija-struja",
  "ntfy_topic": "",
@@ -24,7 +24,7 @@
    ],
    "streets_latin": "Opštine Lajkovac,Ub naselja :Radljevo,Stublenica,Šarbane,Liso Polje,Brgule",
    "streets_cyrillic": "Општине Лајковац,Уб насеља :Радљево,Стубленица,Шарбане,Лисо Поље,Бргуле",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "d0e44b53c33f5ab28180bb5ac1917f4b7005cae1b90393eff36adf7fadc65bdf",
@@ -39,7 +39,7 @@
    ],
    "streets_latin": "opština Aranđelovac naselje Venčane zaseok \"Bunovica\"",
    "streets_cyrillic": "општина Аранђеловац насеље Венчане засеок \"Буновица\"",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "c2d2b6823677e7409276914b45c9fb116cf19907bbf4e3727002a0210d327f77",
@@ -54,7 +54,7 @@
    ],
    "streets_latin": "Opština Ljig:naselje Cvetanovac zaseok Ševarice prema Gagiću",
    "streets_cyrillic": "Општина Љиг:насеље Цветановац засеок Шеварице према Гагићу",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "badfa9283d54e46438fb97a4f3600e834172d6cecb3d295729328adbee3c144a",
@@ -72,7 +72,7 @@
    ],
    "streets_latin": "Opštine Lajkovac,Ub naselja :Liso Polje,Brgule,Radljevo zaseoci(Ekonomija i Šimnatice)",
    "streets_cyrillic": "Општине Лајковац,Уб насеља :Лисо Поље,Бргуле,Радљево засеоци(Економија и Шимнатице)",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "315c4dbda825a298265562f8ba756377ba94624abb386b7deea31d4be53757f0",
@@ -87,7 +87,7 @@
    ],
    "streets_latin": "Naselje Rudovci zaseok Kolonija",
    "streets_cyrillic": "Насеље Рудовци засеок Колонија",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "f27e2db4e8b75878f4300c5d92b55ba04de179d4fad14974cd7910d06827f601",
@@ -102,7 +102,7 @@
    ],
    "streets_latin": "Naselje VLAŠKA: BEOGRADSKI PUT: 210A-212,29,",
    "streets_cyrillic": "Насеље ВЛАШКА: БЕОГРАДСКИ ПУТ: 210А-212,29,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "9563dc1a1b25881717691b53dc974891621212ae3ed4296ff941373136618ea3",
@@ -117,7 +117,7 @@
    ],
    "streets_latin": "Naselje BG-KRNJAČA: PANČEVAČKI PUT: 148A-150,121-127A,131-137,",
    "streets_cyrillic": "Насеље БГ-КРЊАЧА: ПАНЧЕВАЧКИ ПУТ: 148А-150,121-127А,131-137,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "9da0209bc65d85ffa143d95f11db5aa5d8167f36247b62a013071d5f18df597f",
@@ -133,7 +133,7 @@
    ],
    "streets_latin": "Naselje BG-KRNJAČA: PARTIZANSKI BLOK ULICA 1: 8B, Naselje Krnjača: MLADENA MILOVANOVIĆA: 10,",
    "streets_cyrillic": "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б, Насеље Крњача: МЛАДЕНА МИЛОВАНОВИЋА: 10,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "29c2311afaefd82454a99d0776fbca0d689f3d4b59630753b11daa14e74fd738",
@@ -158,7 +158,7 @@
    ],
    "streets_latin": "Naselje BOLJEVCI: BENKOVIH: 2,6-16,13, BRAĆE GAVRILOVIĆ: 18-34,38-50,15-27,31-37,41-55, BRAĆE IKER: 2-8A,12-70,74-76,80-94,1-9,13-43,49-117, BRAĆE VUJIĆ: 2-14,18-26,1A-1B, ČMELIKOVO NASELJE: BB,2-16,20,28,34,40,44-50,56-72,80,84-90,96,1-5,9-15,21,29-31,35,39-51,57-61,65-67,127,131-157,165, FENEČKA: 2-6,12-20,24-30,40-46,54-56,60-66,70,74-98,3-7,11,17,21,25,107, GRABOVAČKA: 14,28, KARAĐORĐEVA: 4,18,22-26,30-70,1-47, UČITELJA JOVANOVIĆA: 6,14-16, VASILIJA NIKOLIĆA-BEJE : 6-8,12,1-7, Naselje JAKOVO: MANASTIR FENEK: BB,",
    "streets_cyrillic": "Насеље БОЉЕВЦИ: БЕНКОВИХ: 2,6-16,13, БРАЋЕ ГАВРИЛОВИЋ: 18-34,38-50,15-27,31-37,41-55, БРАЋЕ ИКЕР: 2-8А,12-70,74-76,80-94,1-9,13-43,49-117, БРАЋЕ ВУЈИЋ: 2-14,18-26,1А-1Б, ЧМЕЛИКОВО НАСЕЉЕ: ББ,2-16,20,28,34,40,44-50,56-72,80,84-90,96,1-5,9-15,21,29-31,35,39-51,57-61,65-67,127,131-157,165, ФЕНЕЧКА: 2-6,12-20,24-30,40-46,54-56,60-66,70,74-98,3-7,11,17,21,25,107, ГРАБОВАЧКА: 14,28, КАРАЂОРЂЕВА: 4,18,22-26,30-70,1-47, УЧИТЕЉА ЈОВАНОВИЋА: 6,14-16, ВАСИЛИЈА НИКОЛИЋА-БЕЈЕ : 6-8,12,1-7, Насеље ЈАКОВО: МАНАСТИР ФЕНЕК: ББ,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "252120a3ab3462159365a991376e13faedc4ce06d175357fb207752471bca3a5",
@@ -179,7 +179,7 @@
    ],
    "streets_latin": "Naselje SURČIN: BRAĆE NIKOLIĆ: 2-12,18-22B,46-46a,19b-21a, CIGINE ČETE: 55-57,61, ĐURĐEVDANSKA: 5V,11, KOVAČKA: 3, KRUŠEDOLSKA: 4-28,1-35, VOJVOĐANSKA: 2-4,10-14,18-26A,30-46,1-15,19-23,27-33, ŽARKA SAMARDŽIĆA: 2-18,22-42,46,50-58,1-5,11-41,",
    "streets_cyrillic": "Насеље СУРЧИН: БРАЋЕ НИКОЛИЋ: 2-12,18-22Б,46-46а,19б-21а, ЦИГИНЕ ЧЕТЕ: 55-57,61, ЂУРЂЕВДАНСКА: 5В,11, КОВАЧКА: 3, КРУШЕДОЛСКА: 4-28,1-35, ВОЈВОЂАНСКА: 2-4,10-14,18-26А,30-46,1-15,19-23,27-33, ЖАРКА САМАРЏИЋА: 2-18,22-42,46,50-58,1-5,11-41,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "d94d0bda6d37f8c1c0f5ce4152a86be843eb27aa3b640e06a09f1bc099f20968",
@@ -194,7 +194,7 @@
    ],
    "streets_latin": "Naselje RIPANj: BRĐANSKA: 140-144A,148-150,154,158-160A,164-166,121-137,",
    "streets_cyrillic": "Насеље РИПАЊ: БРЂАНСКА: 140-144А,148-150,154,158-160А,164-166,121-137,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "3b9fbae53d69261f632e4bd1589a840b82f226435dd5da5196aaad2bf45503b8",
@@ -209,7 +209,7 @@
    ],
    "streets_latin": "DEBARSKA: 14,",
    "streets_cyrillic": "ДЕБАРСКА: 14,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   },
   {
    "id": "ab9cc0ef4d6217cd7a9228aee5f1d5586971b4fc41e2b0d078cd87f4605af8e6",
@@ -225,7 +225,7 @@
    ],
    "streets_latin": "Naselje RIPANj: PALANAČKI POTOK: 26,32,36,40-48,80,17,21-23,27-33,37A-39,47, TIMOČKI PUT: 70-82,86-90,94,98-104A,21,25-25A,29-37,87,",
    "streets_cyrillic": "Насеље РИПАЊ: ПАЛАНАЧКИ ПОТОК: 26,32,36,40-48,80,17,21-23,27-33,37А-39,47, ТИМОЧКИ ПУТ: 70-82,86-90,94,98-104А,21,25-25А,29-37,87,",
-   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+   "source_url": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
   }
  ],
  "seen": {
